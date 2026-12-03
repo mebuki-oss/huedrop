@@ -95,6 +95,20 @@ body {
   display: flex;
   flex-direction: row;
   width: 100%;
+  min-height: 0;
+}
+
+.noscript-fallback {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+.noscript-message {
+  margin: 0;
 }
 
 .color-card {
