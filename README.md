@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/huedrop-icon.png" alt="HueDrop Logo" width="80" />
+  <img src="./assets/apple-touch-icon.png" alt="HueDrop Logo" width="80" />
 </p>
 
 <h1 align="center">HueDrop</h1>
