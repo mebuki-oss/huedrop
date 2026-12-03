@@ -23,8 +23,6 @@ const ICON_LOCKED = `
   </svg>
 `;
 
-const PALETTE_SIZE = 5;
-
 function hslToHex(h, s, l) {
   h = ((h % 360) + 360) % 360;
   s /= 100;
